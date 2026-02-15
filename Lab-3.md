@@ -7,7 +7,7 @@
 
 # Materials
 
-* Four resistors, varying in resistance.
+* 8 resistors
 
 * A computer with access to the internet.
 
@@ -18,43 +18,26 @@
 ## Test Equipment
 
 * **Digital Multimeter (DMM)**: Fluke 87V, used to measure resistance, capacitance, and DC/AC voltage.
-
-
+* **Soldering station**
+* **Small piece of solder**
+* **Solder protoboard**
+* **Resistors:** 1kΩ, 2.2 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ
 * **DC Power Supply:** Korad KD3005D, used to provide precise DC voltages.
 
 
 ## Test Procedures
 
-### **Part One: Classifying and Learning the Components:**
+### **Objective: Learn soldering techniques by building a simple circuit on a solder protoboard.**
+### **1. Resistors**
+Verify that all eight of the given resistors match their color code and are within their tolerance.
+### **2. Building and Soldering the Circuit**
+image of the soldered circuit!
+### **Objective 2: Verify the validity of KCL and KVL laws. Confirm the validity of Thevenin’s and superposition theorems.**
+### **1. Series Circuit**
+Use the circuit that was soldered in the previous objective. Connect the DC power supply to the circuit at 10V. Measure the voltage drop over each resistor. Then measure the current for the total circuit.
+### **2. Parallel Circuit**
 
-### **1. Resistors:** 
-The color code for each of the four resistors was read to determine the expected value and tolerance. The DMM was set to measure resistance (Ω). Each resistance value was then measured using the DMM.
 
-### **2. Capacitors:** 
-The printed code on each capacitor was read to determine the expected capacitance. The DMM was set to measure capacitance (F). Each capacitor was measured using the DMM. When measuring the one electrolytic capacitor, the positive was made sure to connect to the positive and the negative to the negative. 
-
-### **3. DC Power Supply:** 
-The output of the DC power supply was set to +1.5 V, +7.0 V, and +12.0 V. The DMM, set to read voltage (V), was connected to the output terminals to measure. The fixed 3.3V/5.0V and 12V auxiliary outputs were also measured with the DMM. 
-
-### **4. Function Generator & Oscilloscope:** 
-A 10 kΩ resistor was connected to the function generator's output and ground. The function generator was set to a 2 kHz sine wave, and the amplitude setting was set to maximum output. The function generator was hooked to the oscilloscope, and the displayed signal was read. The amplitude  and frequency were measured using four different methods: 
-         
-* Counting Squares: We counted the squares between the peaks of the sine wave. We made sure to only count the full dashes; no spaces between dashes were counted. ex. If the peak was two full squares and two and a half dashes away (2.5 squares), we would've only counted it as 2.4 squares. 
-
-* Cursors: We moved the oscilloscope's vertical and horizontal cursors to two peaks of the sine wave. The oscilloscope displayed the value between the peaks. 
-
-* "Measure" Feature: The oscilloscope's "Measure" menu was used to calculate and display frequency and amplitude automatically.
-
-* DMM: The DMM, first set to measure frequency (Hz) and then voltage (V), was connected across the 10 kΩ resistor.
-  
-   
-## **Part Two: GitHub Setup**
-
-1. Both lab partners completed the "Hello World" GitHub tutorial (https://docs.github.com/en/get-started/quickstart/hello-world) to create their GitHub accounts. 
-
-2. One lab partner made a new public repository named BAE305-SP25-Lab1 and initialized it with a README file. The other lab partner was then invited as a collaborator to allow all members of the team to edit the report. 
-
-3. The lab report was written on the main Wiki page, following the provided structure.
 
 
 # Results
