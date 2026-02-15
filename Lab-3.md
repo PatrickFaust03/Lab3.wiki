@@ -36,6 +36,14 @@ image of the soldered circuit!
 ### **1. Series Circuit**
 Use the circuit that was soldered in the previous objective. Connect the DC power supply to the circuit at 10V. Measure the voltage drop over each resistor. Then measure the current for the total circuit.
 ### **2. Parallel Circuit**
+Use the prototyping breadboard to build a new parallel circuit.
+image of circuit
+Verify the DC power supply is within 0.1V of its stated voltage.
+### **2.1 KCL**
+Measure the current through each resistor.
+### **2.2 KVL**
+Measure the voltage drop across each resistor. Then calculate the expected voltage drop using ohms law and compare the results.
+### **2.3 Thevenin and Norton**
 
 
 
@@ -90,7 +98,14 @@ Fluke DMM (AC Voltage) | 1.912 kHz | 7.13 V (RMS)
 
 # Discussion 
 
-
+Discussion Question 1: Are the measured currents in agreement with Kirchhoff’s Current Law?
+Discussion Question 2: Compare the measured values and the calculated values. Are these in
+agreement with Kirchhoff’s Voltage Law?
+Discussion Question 3: Calculate the power delivered by the power supply and the power
+dissipated by every resistor. Is the power delivered by the power supply equal to the total power
+dissipated?
+Discussion Question 4: Using circuit analysis, calculate RTH, IN, and VTH, and compare them with
+the measured values. Are the calculated values in agreement with the measured values?
 
 
 # Conclusion
