@@ -67,10 +67,11 @@ Expected Resistance (ohms) | Measured Resistance | Tolerance (+/-) | Max Expecte
 6800 | 7180 | 0.1 | 7518 | 6082 | Yes
 220000 | 229900 | 0.1 | 242990 | 197010 | Yes
 
+Each resistor was within tolerance of its expected resistance. This means the resistor will behave how we expect it to, and we can contiune to use them in our lab. 
+
 ### Table 2: Series Circuit Measurements
 
 Measured Across | Voltage Measured (V) | Current Measured (mA)
-
 --| -- | --
 Entire Circuit | 9.9 | 1.24 
 1K resistor | 1.209 |-
@@ -79,11 +80,46 @@ Entire Circuit | 9.9 | 1.24
 
 
 
+### Table 3: Parallel Circuit Current Measurements 
+Current Label | Measured Value
+-- | -- 
+I total| 1.8 mA
+I2/3 | 0.17 mA
+I4 | 15.3 μA
+I5 | 1.62 mA
+
+
+
+### Table 4: Parallel Circuit Voltage Measurements
+Voltage | Measured Magnitude | Calculated Voltages
+-- | -- | --
+V total | 11.98 V | -
+V1 | 8.48 V | -
+V2 | 1.122 V | -
+V3 | 2.377 V | - 
+V4 | 3.5 V | -
+V5 | 3.5 V | -
+
+
+
+### Table 5: Thevenin- Norton Equivalents
+Variable | Measured | Calculated 
+-- | -- | --
+VR4 / VTH | 9.71V | -
+IN | 2.54 mA | -
+RTH | 3.854 kΩ | -
+ 
+
+
 # Discussion 
 
 Discussion Question 1: Are the measured currents in agreement with Kirchhoff’s Current Law?
 
+Yes, the current measured across each element is equivalent to the current measured across the entire circuit. 
+
 Discussion Question 2: Compare the measured values and the calculated values. Are these in agreement with Kirchhoff’s Voltage Law?
+
+
 
 Discussion Question 3: Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power
 dissipated?
