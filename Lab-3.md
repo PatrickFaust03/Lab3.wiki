@@ -90,23 +90,7 @@ Fluke DMM (AC Voltage) | 1.912 kHz | 7.13 V (RMS)
 
 # Discussion 
 
-**Do the instruments agree with the expected value?**
-After measuring all four of the resistors with the DMM, each one of the resistors were within the allowed tolerance. Three of the capacitors expected values agreed with the instrument readings. Capacitor 3, which was the small yellow bead shaped capacitor, did not agree with the DMM reading. Since the value we read was so far off from the expected value, we are assuming that we read the printed code wrong. This is most likely what happened because we had a lot of trouble reading the tiny print. 
 
 
-**Does polarity affect the measurement of the electrolytic capacitor?**
-It is very important to consider the polarity of the electrolytic capacitor. Connecting the nodes incorrectly could result damaging the equipment and incorrect measurements. 
-
-
-
-
-**Discussion Question One:** Do the DMM and Power Supply agree with each other? Why?
-
-Using the DC power supply and the DMM, we were able to determine that the expected output voltage and the measured voltage were almost identical. The 12V auxiliary output expected voltage was the most accurate out of the auxiliary outputs. The 5V and 3.3V auxiliary outputs had a larger margin of error in their measured output voltage, but the error was still within an acceptable tolerance. Both of these are high quality instruments so it is no surprise that they are very accurate. 
-
-**Discussion Question Two:** Do Function Generator and Oscilloscope agree? Why? 
-
-Yes, all of the way to measure the FG's output were consistent. The DMM was also consistent with these methods. The DMM measured the voltage as 7.13, which is an RMS reading. Converting this RMS value to peak-to-peak with the formula ( V= RMS* 2 sqrt(2) ) we get 20.17 V, which is consistent with our other readings. 
 
 # Conclusion
-During this lab we learned how to operate important a DMM, oscilloscope, function generator, and a DC power supply. Knowing how to use these instruments will help us with our future as engineering students and practicing engineers. Learning how to use, and writing a lab report in, GitHub allowed us to practice and refine our technical writing and collaboration skills, which will also be very important for our future as engineers. 
