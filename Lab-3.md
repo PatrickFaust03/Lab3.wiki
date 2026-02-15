@@ -44,55 +44,33 @@ Measure the current through each resistor.
 ### **2.2 KVL**
 Measure the voltage drop across each resistor. Then calculate the expected voltage drop using ohms law and compare the results.
 ### **2.3 Thevenin and Norton**
-
+Remove R5 from the circuit
 
 
 
 # Results
 ### Table 1: Resistor Measurements
 
-Resistor | Color Code | Expected Resistance (Ω) | Tolerance (±) | Max Expected (Ω) | Min Expected (Ω) | Measured Resistance | Within Tolerance?
--- | -- | -- | -- | -- | -- | -- | --
-Resistor 1 | blue, grey, red, silver | 6800 | 10% | 7480 | 6120 | 7.3 kΩ | Yes
-Resistor 2 | brown, black, orange, gold | 10000 | 5% | 10500 | 9500 | 10.3 kΩ | Yes
-Resistor 3 | red, red, gold, gold | 2.2 | 5% | 2.31 | 2.09 | 2.3 Ω | Yes
-Resistor 4 | yellow, purple, green, gold | 4,700,000 | 5% | 4,935,000 | 4,465,000 | 4.88 MΩ | Yes
+Expected Resistance (ohms) | Measured Resistance | Tolerance (+/-) | Max Expected Resistance | Min Expected Resistance | Within Tolerance?
+-- | -- | -- | -- | -- | --
+4700 | 4753 | 0.05 | 4937.65 | 4462.35 | Yes
+1000 | 987 | 0.05 | 1049.35 | 950.65 | Yes
+5100 | 4993 | 0.05 | 5349.65 | 4850.35 | Yes
+15000 | 15220 | 0.05 | 15761 | 14239 | Yes
+2200 | 2173 | 0.05 | 2308.65 | 2091.35 | Yes
+2200 | 2168 | 0.05 | 2308.4 | 2091.6 | Yes
+6800 | 7180 | 0.1 | 7518 | 6082 | Yes
+220000 | 229900 | 0.1 | 242990 | 197010 | Yes
 
 
-### Table 2: Capacitor Measurements 
-
-Capacitor | Expected Capacitance | Tolerance (±) | Max Expected | Min Expected | Measured Capacitance | Within Tolerance?
--- | -- | -- | -- | -- | -- | --
-Capacitor 1 | 1 µF | 20% (K)* | 1.2 µF | 0.8 µF | 1.059 µF | Yes
-Capacitor 2 | 10 nF | 5% (J)* | 10.5 nF | 9.5 nF | 10.2 nF | Yes
-Capacitor 3 | 22 pF | 5% (J) | 23.1 pF | 20.9 pF | 0.31 nF (310 pF) | No
-Capacitor 4 | 100 µF | 20% (M)* | 120 µF | 80 µF | 102.1 µF | Yes
-
-* For these capacitors, we could not read a tolerance code so we just used the most common large range level of tolerance for that type of capacitor. 
 
 
-### Table 3: DC Power Supply Verification
 
 
-Expected Voltage Output (V) | Voltage Read (V)
--- | --
-1.5 | 1.48
-7 | 6.99
-12 | 11.99
-12 V Aux Output | 11.99
-5 V Aux Output | 5.165
-3.3 V Aux Output | 3.393
-
-### Table 4: Function Generator Signal Analysis 
 
 
-Measurement Method | Measured Frequency | Measured Amplitude 
--- | -- | -- 
-Function Generator Dial Setting | 2.00 kHz | Max Setting 
-Oscilloscope (Counting Squares) | 1.80 kHz | 20.40 V 
-Oscilloscope (Cursors) | 1.851 kHz | 20.40 V  
-Oscilloscope (Auto-Measure) | 1.804 kHz | 20.40 V  
-Fluke DMM (AC Voltage) | 1.912 kHz | 7.13 V (RMS)
+
+
 
 
 
