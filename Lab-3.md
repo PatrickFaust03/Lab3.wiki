@@ -40,11 +40,13 @@ Use the prototyping breadboard to build a new parallel circuit.
 image of circuit
 Verify the DC power supply is within 0.1V of its stated voltage.
 ### **2.1 KCL**
-Measure the current through each resistor.
+Measure the current through each resistor. 
 ### **2.2 KVL**
 Measure the voltage drop across each resistor. Then calculate the expected voltage drop using ohms law and compare the results.
 ### **2.3 Thevenin and Norton**
-Remove R5 from the circuit
+Remove R5 from the circuit. Then measure the voltage across R4. This voltage is VTH. Then use the DMM to short circuit R4 and measure the current which is In. Then remove the DCPS leads from the circuit and replace them with one wire joining the
+disconnected end of R1 with the disconnected end of R3. Then use the DMM as an Ohm meter to measure the equivalent resistance (RTH/RN) for the whole
+passive circuit.
 
 
 
