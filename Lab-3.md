@@ -4,7 +4,7 @@
 
 # Introduction
 In this lab, we aimed to further develop our circuit analysis skills through building both a series and parallel circuit and verifying Kirchoff's Voltage Law (KVL), Kirchoff's Current Law (KCL) and Ohm's Law. We also learned basic soldering techniques. 
-
+Using measured Voltages and Currents across our circuits, we were able to visualize and verify these important laws in basic circuits. 
 
 # Methods
 
@@ -67,26 +67,27 @@ Expected Resistance (ohms) | Measured Resistance | Tolerance (+/-) | Max Expecte
 6800 | 7180 | 0.1 | 7518 | 6082 | Yes
 220000 | 229900 | 0.1 | 242990 | 197010 | Yes
 
+### Table 2: Series Circuit Measurements
 
+Measured Across | Voltage Measured (V) | Current Measured (mA)
 
-
-
-
-
-
-
-
+--| -- | --
+Entire Circuit | 9.9 | 1.24 
+1K resistor | 1.209 |-
+2.2K resistor | 2.663 | -
+5.1K resistor | 6.115 | -
 
 
 
 # Discussion 
 
 Discussion Question 1: Are the measured currents in agreement with Kirchhoff’s Current Law?
-Discussion Question 2: Compare the measured values and the calculated values. Are these in
-agreement with Kirchhoff’s Voltage Law?
-Discussion Question 3: Calculate the power delivered by the power supply and the power
-dissipated by every resistor. Is the power delivered by the power supply equal to the total power
+
+Discussion Question 2: Compare the measured values and the calculated values. Are these in agreement with Kirchhoff’s Voltage Law?
+
+Discussion Question 3: Calculate the power delivered by the power supply and the power dissipated by every resistor. Is the power delivered by the power supply equal to the total power
 dissipated?
+
 Discussion Question 4: Using circuit analysis, calculate RTH, IN, and VTH, and compare them with
 the measured values. Are the calculated values in agreement with the measured values?
 
