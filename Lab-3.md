@@ -3,19 +3,12 @@
 * Date: February 9, 2026
 
 # Introduction
-
-
-# Materials
-
-* 8 resistors
-
-* A computer with access to the internet.
-
+In this lab, we aimed to further develop our circuit analysis skills through building both a series and parallel circuit and verifying Kirchoff's Voltage Law (KVL), Kirchoff's Current Law (KCL) and Ohm's Law. We also learned basic soldering techniques. 
 
 
 # Methods
 
-## Test Equipment
+## Test Equipment and materials
 
 * **Digital Multimeter (DMM)**: Fluke 87V, used to measure resistance, capacitance, and DC/AC voltage.
 * **Soldering station**
@@ -24,30 +17,40 @@
 * **Resistors:** 1kΩ, 2.2 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ
 * **DC Power Supply:** Korad KD3005D, used to provide precise DC voltages.
 
-
 ## Test Procedures
 
-### **Objective: Learn soldering techniques by building a simple circuit on a solder protoboard.**
-### **1. Resistors**
-Verify that all eight of the given resistors match their color code and are within their tolerance.
-### **2. Building and Soldering the Circuit**
-image of the soldered circuit!
-### **Objective 2: Verify the validity of KCL and KVL laws. Confirm the validity of Thevenin’s and superposition theorems.**
-### **1. Series Circuit**
-Use the circuit that was soldered in the previous objective. Connect the DC power supply to the circuit at 10V. Measure the voltage drop over each resistor. Then measure the current for the total circuit.
-### **2. Parallel Circuit**
-Use the prototyping breadboard to build a new parallel circuit.
-image of circuit
-Verify the DC power supply is within 0.1V of its stated voltage.
-### **2.1 KCL**
-Measure the current through each resistor. 
-### **2.2 KVL**
-Measure the voltage drop across each resistor. Then calculate the expected voltage drop using ohms law and compare the results.
-### **2.3 Thevenin and Norton**
-Remove R5 from the circuit. Then measure the voltage across R4. This voltage is VTH. Then use the DMM to short circuit R4 and measure the current which is In. Then remove the DCPS leads from the circuit and replace them with one wire joining the
-disconnected end of R1 with the disconnected end of R3. Then use the DMM as an Ohm meter to measure the equivalent resistance (RTH/RN) for the whole
-passive circuit.
+### **Objective 1: Learn soldering techniques by building a simple circuit on a solder protoboard.**
 
+### **1. Resistors**
+TO begin the lab, we first verified that all eight of the given resistors matched their color code and are were within their tolerance. The DMM was set to measure resistance (Ω). Each resistance value was then measured and entered into the an excel spreadsheet. The spreadsheet included the tolerance, maximum and minimum resistance. All eight of our resistors were within their tolerance and so we continued the lab with them. 
+
+### **2. Building and Soldering the Circuit**
+Our next goal was to build a circuit on the soldering board. Both lab partners had never used a soldering station, so we were very cautious to follow given directions and go slow. 
+
+image of the soldered circuit!
+
+Once we soldered the resistors into place, we just directly clipped the power supply and ground wires to the terminals of the 1k and 5.1k resistors. 
+
+### **Objective 2: Verify the validity of KCL and KVL laws. Confirm the validity of Thevenin’s and superposition theorems.**
+
+### **1. Series Circuit**
+Use circuit we made, we turned the DC power supply to 10V. Then, using the DMM, we measured the voltage drop over each resistor. We started by measuring the voltage across the entire circuit. Then, we measured the voltage across each resistor to ensure they added up to measured voltage acorss the entire circuit, verifying the KVL law. Next, we changed the DMM to measure the current in the circuit. We followed the same steps and measured the current across each resistor as well to verify the KCL law. 
+
+### **2. Parallel Circuit**
+Next, on a separate prototyping breadboard, we built a new parallel circuit.
+
+image of circuit
+
+We used the DMM on a Voltage setting, we verified the DC power supply was within 0.1V of its stated voltage.
+
+### **2.1 KCL**
+We measured the current through each resistor using the DMM mA setting. We started by measuring the current through the entire resistor, then at each node. For I4, we changed the DMM to the microamps setting for a more accurate reading. 
+
+### **2.2 KVL**
+We once again changed the DMM to voltage. We measued the voltage acorss the entire circuit and then the voltage drop across each resistor. We then calculated the expected voltage drop using ohms law and compared the results.
+
+### **2.3 Thevenin and Norton**
+To test Thevenin's theorem, we began by removing the load resistor (R5). We then measured the voltage across R4, this is the same voltage that would be applied to the "load". Then, using the DMM in DC current mode and connecting it to the terminals of R4, we measured IN. Finally, we measured the equivalent resistance across R4 to verify the theorem. 
 
 
 # Results
@@ -79,14 +82,11 @@ Expected Resistance (ohms) | Measured Resistance | Tolerance (+/-) | Max Expecte
 # Discussion 
 
 Discussion Question 1: Are the measured currents in agreement with Kirchhoff’s Current Law?
-
 Discussion Question 2: Compare the measured values and the calculated values. Are these in
 agreement with Kirchhoff’s Voltage Law?
-
 Discussion Question 3: Calculate the power delivered by the power supply and the power
 dissipated by every resistor. Is the power delivered by the power supply equal to the total power
 dissipated?
-
 Discussion Question 4: Using circuit analysis, calculate RTH, IN, and VTH, and compare them with
 the measured values. Are the calculated values in agreement with the measured values?
 
