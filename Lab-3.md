@@ -8,7 +8,7 @@ Using measured Voltages and Currents across our circuits, we were able to visual
 
 # Methods
 
-## Test Equipment and materials
+## Test Equipment and Materials
 
 * **Digital Multimeter (DMM)**: Fluke 87V, used to measure resistance, capacitance, and DC/AC voltage.
 * **Soldering station**
@@ -16,7 +16,7 @@ Using measured Voltages and Currents across our circuits, we were able to visual
 * **Solder protoboard**
 * **Resistors:** 1kΩ, 2.2 kΩ, 2.2 kΩ, 5.1 kΩ, 4.7 kΩ, 6.8 kΩ, 15 kΩ, 220 kΩ
 * **DC Power Supply:** Korad KD3005D, used to provide precise DC voltages.
-* **Prototyping Breadboard
+* **Prototyping Breadboard**
 
 ## Test Procedures
 
