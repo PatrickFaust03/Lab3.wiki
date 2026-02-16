@@ -28,7 +28,8 @@ To begin the lab, we first verified that all eight of the given resistors matche
 ### **2. Building and Soldering the Circuit**
 Our next goal was to build a circuit on the soldering board. Both lab partners had never used a soldering station, so we were very cautious to follow the given directions and go slowly. We soldered the 1K, 2.2K, and 5.1K resistors in a series configuration. 
 
-image of the soldered circuit!
+![IMG_4238](https://github.com/user-attachments/assets/41e36b1f-74e7-4133-a501-43c9fac77b25)
+Figure 1: Series circuit Soldering, connected to DC power supply.
 
 Once we soldered the resistors into place, we just directly clipped the power supply and ground wires to the terminals of the 1k and 5.1k resistors. 
 
@@ -40,7 +41,8 @@ We turned the DC power supply to 10V. Then, using the DMM, we measured the volta
 ### **2. Parallel Circuit Analysis**
 Next, on a separate prototyping breadboard, we built a new parallel circuit, shown in Figure 2. 
 
-image of circuit
+![IMG_0154](https://github.com/user-attachments/assets/52aab5d4-2dcf-462c-b601-b340ee4a32e0)
+Figure 2: Parallel Circuit Diagram and locations of current measurements.
 
 We used the DMM on a Voltage setting, and we verified that the DC power supply was within 0.1V of its stated voltage.
 
