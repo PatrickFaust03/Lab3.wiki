@@ -108,10 +108,11 @@ We calculated voltages using Ohm's Law ( V = I * R ). Each voltage was within 5%
 ### Table 5: Thevenin- Norton Equivalents
 Variable | Measured | Calculated 
 -- | -- | --
-VR4 / VTH | 9.71V | -
-IN | 2.54 mA | -
-RTH | 3.854 kΩ | -
- 
+VR4 / VTH | 9.71 V |  9.70 V
+IN | 2.54 mA | 2.55 mA
+RTH | 3.854 kΩ |  3.80 kΩ
+
+First R23 was found by adding R2 and R3 together. R23 = 21.8 kΩ. R234 = (R23 * R4)/(R23 + R4) which is 19.83 kΩ. VTH was found using the voltage divider rule where VTH = Vin * (R234/(R1 + R234)). VTH = 9.70 V. RTH is found by calculating the sum between R1 and R23 while in parallel. R123 = 3.87kΩ. Then RTH is found by summing R123 and R4 in parallel. RTH = 3.80 kΩ. Finally IN = VTH/RTH. IN = 2.55 mA. 
 
 # Discussion 
 
@@ -145,6 +146,7 @@ The power delivered by the power supply is nearly equal to the total power dissi
 **Discussion Question 4:**
 Using circuit analysis, calculate RTH, IN, and VTH, and compare them with the measured values. Are the calculated values in agreement with the measured values?
 
+After calculating RTH, IN, and VTH and comparing the values with the measured values, it can be seen that the values agree with each other. 
 
 # Conclusion
 In this lab, we learned simple soldering techniques and built a series circuit on a solder protoboard. Soldering can become a valuable skill if we end up doing electrical engineering or any type of building electrical components. 
